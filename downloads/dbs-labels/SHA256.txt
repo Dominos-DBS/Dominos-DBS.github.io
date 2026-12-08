@@ -1,1 +1,1 @@
-0340d795d040faeb593cc33613bd2ac4458ac9fa9b50a026299610814ffada62  DBS-Labels-3.3.5-Windows-x64.zip
+7f1a3f0b543172dc8f9e215f5f3750428039fece819d80a556e7ff11e14c89bb  DBS-Labels-3.3.6-Windows-x64.zip

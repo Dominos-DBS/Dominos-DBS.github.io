@@ -1,7 +1,13 @@
 {
-  "version": "3.3.16",
-  "size_bytes": 95945593,
-  "sha256": "e404269b8880515724bad329021c56e88f4e224b984d1ceb7ca37db04496f10d",
-  "download_url": "https://dominos-dbs.com/downloads/dbs-labels/DBS-Labels-3.3.16-Windows-x64.zip",
-  "deltas": {}
+  "version": "3.3.17",
+  "size_bytes": 95981642,
+  "sha256": "113e1bf3f170148b99d4681fe273fdb90622fb7ed4c512e9e8a004e2e9109eae",
+  "download_url": "https://dominos-dbs.com/downloads/dbs-labels/DBS-Labels-3.3.17-Windows-x64.zip",
+  "deltas": {
+    "3.3.16": {
+      "download_url": "https://dominos-dbs.com/downloads/dbs-labels/DBS-Labels-3.3.16-to-3.3.17-delta.zip",
+      "sha256": "fc5a827293eb78a042659711f2cd40e8daa249653d87df219ff09cb43edcb85b",
+      "size_bytes": 19190798
+    }
+  }
 }

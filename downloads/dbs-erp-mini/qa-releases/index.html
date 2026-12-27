@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="Page technique temporaire de validation QA de DBS - ERP_mini. Ne pas distribuer.">
+<title>DBS - ERP_mini | Test QA uniquement</title>
+<style>
+:root{color-scheme:light;--ink:#19294a;--muted:#52617c;--line:#dfe7f6;--blue:#284a9b;--green:#086458}
+*{box-sizing:border-box}body{margin:0;background:#f1f5fc;color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{width:min(calc(100% - 36px),850px);margin-inline:auto}header{padding:24px 0}a{color:var(--blue)}
+.back{font-weight:700;text-decoration:none}.hero{background:white;border:1px solid var(--line);border-radius:24px;box-shadow:0 12px 38px #18365d15;padding:clamp(23px,5vw,44px)}
+.head{display:flex;align-items:center;gap:16px}.head img{width:76px;height:76px}.kicker{font-size:.76rem;font-weight:800;letter-spacing:.12em;color:var(--green);text-transform:uppercase;margin:0 0 2px}
+h1{font-size:clamp(31px,7vw,53px);line-height:1.04;margin:0}h2{font-size:1.25rem;margin:0 0 10px}
+.lead{font-size:1.12rem;max-width:57ch;color:var(--muted);margin:24px 0}
+.badges{display:flex;gap:8px;flex-wrap:wrap;padding:0;margin:0 0 23px;list-style:none}.badges li{background:#edf3fb;color:#314971;border-radius:24px;padding:5px 11px;font-weight:650;font-size:.87rem}
+.cta{display:inline-flex;background:var(--blue);color:white;padding:12px 19px;border-radius:11px;text-decoration:none;font-weight:800;align-items:center;gap:7px}.cta:hover{background:#17347d}
+small{display:block;margin-top:10px;color:var(--muted)}.guide{margin-top:17px;background:#e9eff9;border:1px solid var(--line);border-radius:17px;padding:21px 24px}.guide ol{padding-left:1.25rem;margin:0}.guide li+li{margin-top:6px}footer{color:var(--muted);padding:19px 0 35px;font-size:.91rem}
+@media(max-width:480px){.head img{width:58px;height:58px}.cta{width:100%;justify-content:center}}
+.brand{width:76px;min-width:76px;height:76px;border-radius:20px;background:#284a9b;color:white;display:grid;place-content:center;text-align:center;font-size:24px;font-weight:850;line-height:1.03}.brand span{font-size:13px;color:#a8f1d9;letter-spacing:.14em}.status{padding:12px 15px;background:#edf3fb;border:1px solid var(--line);border-radius:11px;color:var(--muted)}.hash{overflow-wrap:anywhere;font:12px/1.6 ui-monospace,monospace}.cta[disabled]{background:#657086;cursor:not-allowed}.guide p:last-child{margin-bottom:0}@media(max-width:480px){.brand{width:58px;min-width:58px;height:58px;font-size:20px}.brand span{font-size:10px}}</style>
+</head>
+<body>
+<header class="wrap"><a class="back" href="/">← Dominos Business Solutions</a></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="app-title">
+<div class="head"><div class="brand" aria-hidden="true">DBS<span>mini</span></div><div><p class="kicker">Validation technique QA · Ne pas distribuer</p><h1 id="app-title">DBS - ERP_mini QA</h1></div></div>
+<p class="status"><strong>Version de test uniquement.</strong> Non destinée aux clients, à la commercialisation ni à des données réelles. Cette page publique non référencée est réservée à la validation technique du téléchargement, de l'installation et de la mise à jour sur un environnement isolé.</p>
+<ul class="badges"><li>Windows 64 bits</li><li>Démonstration isolée</li><li>0.8.4 → 0.8.5 (QA)</li></ul>
+<a class="cta" href="https://github.com/Dominos-DBS/dbs-mini-qa-releases/releases/download/v0.8.4/DBS-ERP_mini-QA-Setup-0.8.4.exe" rel="noopener">Télécharger le programme QA 0.8.4 pour Windows</a><small>Programme d’installation EXE · 27.12 Mio · <a href="https://github.com/Dominos-DBS/dbs-mini-qa-releases/releases/download/v0.8.4/DBS-ERP_mini-QA-notes-0.8.4.txt">Notes QA 0.8.4</a> · <a href="https://github.com/Dominos-DBS/dbs-mini-qa-releases/releases/download/v0.8.5/DBS-ERP_mini-QA-notes-0.8.5.txt">Notes QA 0.8.5</a></small><small>SHA-256 : <code class="hash">e647a74ba009ced9abe59d9693b1a5fe89f06f8449d03bfc2738cdd7e867232b</code></small>
+</section>
+<section class="guide" aria-labelledby="test"><h2 id="test">Procédure de validation</h2>
+<ol><li>Vérifier l'empreinte SHA-256 du fichier téléchargé et son origine.</li>
+<li>Installer uniquement dans le dossier QA isolé prévu pour la démonstration.</li>
+<li>Utiliser exclusivement des données fictives.</li>
+<li>Ouvrir les mises à jour dans l'application : vérifier les notes du correctif synthétique 0.8.5 puis confirmer si elles correspondent au test prévu.</li>
+<li>En cas d'alerte de sécurité, arrêter le test et transmettre l'information à DBS.</li></ol>
+</section>
+<section class="guide" aria-labelledby="signed"><h2 id="signed">Canal de validation séparé</h2>
+<p>Ce canal QA et ses signatures sont distincts des futures versions commerciales. Ne pas utiliser ses fichiers pour mettre à jour un poste client.</p>
+<ul><li><a href="./latest.json">Index signé QA 0.8.4</a></li><li><a href="./manifest-0.8.4.json">Manifeste signé de mise à jour QA 0.8.4 → 0.8.5</a></li></ul>
+</section>
+</main><footer class="wrap">Une question ? <a href="mailto:contact@dominos-dbs.com">contact@dominos-dbs.com</a></footer>
+</body></html>

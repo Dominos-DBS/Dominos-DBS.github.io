@@ -26,19 +26,20 @@ small{display:block;margin-top:10px;color:var(--muted)}.guide{margin-top:17px;ba
 <section class="hero" aria-labelledby="app-title">
 <div class="head"><div class="brand" aria-hidden="true">DBS<span>mini</span></div><div><p class="kicker">Validation technique QA · Ne pas distribuer</p><h1 id="app-title">DBS - ERP_mini QA</h1></div></div>
 <p class="status"><strong>Version de test uniquement.</strong> Non destinée aux clients, à la commercialisation ni à des données réelles. Cette page publique non référencée est réservée à la validation technique du téléchargement, de l'installation et de la mise à jour sur un environnement isolé.</p>
-<ul class="badges"><li>Windows 64 bits</li><li>Démonstration isolée</li><li>0.8.4 → 0.8.5 (QA)</li></ul>
-<a class="cta" href="https://github.com/Dominos-DBS/dbs-mini-qa-releases/releases/download/v0.8.4/DBS-ERP_mini-QA-Setup-0.8.4.exe" rel="noopener">Télécharger le programme QA 0.8.4 pour Windows</a><small>Programme d’installation EXE · 27.12 Mio · <a href="https://github.com/Dominos-DBS/dbs-mini-qa-releases/releases/download/v0.8.4/DBS-ERP_mini-QA-notes-0.8.4.txt">Notes QA 0.8.4</a> · <a href="https://github.com/Dominos-DBS/dbs-mini-qa-releases/releases/download/v0.8.5/DBS-ERP_mini-QA-notes-0.8.5.txt">Notes QA 0.8.5</a></small><small>SHA-256 : <code class="hash">e647a74ba009ced9abe59d9693b1a5fe89f06f8449d03bfc2738cdd7e867232b</code></small>
+<p class="status"><strong>Édition précédente 0.8.4 / 0.8.5 : ne plus utiliser.</strong> Les fichiers précédents sont conservés pour la traçabilité du test initial. Le nouveau test 0.8.6 → 0.8.7 vérifie le téléchargement HTTPS corrigé et la mise à jour signée.</p>
+<ul class="badges"><li>Windows 64 bits</li><li>Démonstration isolée</li><li>0.8.6 → 0.8.7 (QA)</li></ul>
+<a class="cta" href="https://github.com/Dominos-DBS/dbs-mini-qa-releases/releases/download/v0.8.6/DBS-ERP_mini-QA-Setup-0.8.6.exe" rel="noopener">Télécharger le programme QA 0.8.6 pour Windows</a><small>Programme d’installation EXE · 27.12 Mio · <a href="https://github.com/Dominos-DBS/dbs-mini-qa-releases/releases/download/v0.8.6/DBS-ERP_mini-QA-notes-0.8.6.txt">Notes QA 0.8.6</a> · <a href="https://github.com/Dominos-DBS/dbs-mini-qa-releases/releases/download/v0.8.7/DBS-ERP_mini-QA-notes-0.8.7.txt">Notes QA 0.8.7</a></small><small>SHA-256 : <code class="hash">ad54d3e1b06b4418f7573d2f5ca19cf652033e0396d76f16831c4d411e59139e</code></small>
 </section>
 <section class="guide" aria-labelledby="test"><h2 id="test">Procédure de validation</h2>
 <ol><li>Vérifier l'empreinte SHA-256 du fichier téléchargé et son origine.</li>
 <li>Installer uniquement dans le dossier QA isolé prévu pour la démonstration.</li>
 <li>Utiliser exclusivement des données fictives.</li>
-<li>Ouvrir les mises à jour dans l'application : vérifier les notes du correctif synthétique 0.8.5 puis confirmer si elles correspondent au test prévu.</li>
+<li>Ouvrir les mises à jour dans l'application : vérifier les notes du correctif synthétique 0.8.7 puis confirmer si elles correspondent au test prévu.</li>
 <li>En cas d'alerte de sécurité, arrêter le test et transmettre l'information à DBS.</li></ol>
 </section>
 <section class="guide" aria-labelledby="signed"><h2 id="signed">Canal de validation séparé</h2>
 <p>Ce canal QA et ses signatures sont distincts des futures versions commerciales. Ne pas utiliser ses fichiers pour mettre à jour un poste client.</p>
-<ul><li><a href="./latest.json">Index signé QA 0.8.4</a></li><li><a href="./manifest-0.8.4.json">Manifeste signé de mise à jour QA 0.8.4 → 0.8.5</a></li></ul>
+<ul><li><a href="./latest.json">Index signé QA 0.8.6</a></li><li><a href="./manifest-0.8.6.json">Manifeste signé de mise à jour QA 0.8.6 → 0.8.7</a></li></ul>
 </section>
 </main><footer class="wrap">Une question ? <a href="mailto:contact@dominos-dbs.com">contact@dominos-dbs.com</a></footer>
 </body></html>

@@ -104,6 +104,40 @@
   .app-tooltip{position:absolute;z-index:5;top:100%;left:50%;transform:translateX(-50%);width:min(255px,calc(100vw - 48px));max-width:255px;padding:12px 13px;text-align:left;background:#fff;color:#173b68;border:1px solid #59d6bd;border-radius:8px;box-shadow:0 9px 26px #09213c55;font-size:.83rem;line-height:1.45}
   .app-tooltip.above{top:auto;bottom:100%}
   .app-tooltip[hidden]{display:none!important}
+  /* A readable modern domino: ivory face, central rule, tiny pip and rounded bevel. */
+  .app-tile{
+    position:relative;display:grid;grid-template-rows:66px 1px auto 1fr;grid-template-columns:minmax(0,1fr);
+    justify-items:center;align-items:center;align-content:stretch;
+    row-gap:4px;min-height:136px;padding:7px 8px 9px;
+    border:1px solid #d4e4e8;border-radius:12px;
+    background:linear-gradient(145deg,#fff 0%,#f4f8f9 100%);
+    box-shadow:0 3px 0 #96adb8,0 5px 10px #071d3c32;
+    color:#173b68!important;
+    transition:background .15s,border-color .15s,box-shadow .15s;
+  }
+  .app-tile::before{
+    content:"";position:absolute;top:12px;left:12px;
+    width:5px;height:5px;background:#159e87;border-radius:50%;
+  }
+  .app-tile .app-icon{grid-row:1;background:transparent}
+  .app-tile::after{
+    content:"";grid-row:2;align-self:center;justify-self:stretch;
+    height:1px;margin:0 3px;background:#aabfc9;
+  }
+  .app-tile strong{grid-row:3;color:#173b68}
+  .app-tile small{grid-row:4;align-self:start;color:#405d76}
+  .app-tile:hover,.app-tile:focus-visible{
+    background:linear-gradient(145deg,#fff,#e9f7f4);
+    border-color:#159e87;box-shadow:0 3px 0 #159e87,0 6px 14px #071d3c44;
+  }
+  .app-tile:focus-visible{outline:3px solid #59d6bd;outline-offset:3px}
+  .app-info span{background:#fff;color:#173b68;border-color:#96adb8}
+  .app-info:hover span,.app-info:focus-visible span,.app-info[aria-expanded=true] span{background:#159e87;color:#fff;border-color:#159e87}
+  .app-info:focus-visible{outline:2px solid #159e87;outline-offset:-3px}
+  .guide-beta span{background:#087d69;color:#fff}
+  @media(max-width:560px){.app-tile{min-height:138px;padding:7px 4px 9px}.app-tile::before{left:8px;top:10px}}
+  @media(prefers-reduced-motion:reduce){.app-tile{transition:none}}
+
   .app-entry:nth-child(3n+1) .app-tooltip{left:0;transform:none}
   .app-entry:nth-child(3n) .app-tooltip{left:auto;right:0;transform:none}
   .app-entry:has(.app-tooltip:not([hidden])){z-index:6}
@@ -366,7 +400,7 @@
           <div class="app-entry"><a class="app-tile" aria-describedby="desc-erp" href="https://github.com/Dominos-DBS/dbs-releases/releases/latest/download/DBS-Setup-latest.exe" id="download-dbs-erp" ><span class="app-icon"><img src="/downloads/dbs-erp-mini/dbs-mini.png" width="58" height="58" alt="" class="erp-mark"></span><strong>DBS ERP</strong><small>Essai gratuit</small></a><button type="button" class="app-info" aria-controls="desc-erp" aria-expanded="false" aria-label="À propos de ERP"><span aria-hidden="true">i</span></button><div class="app-tooltip" id="desc-erp" role="tooltip" hidden>Gérez les stocks, achats, commandes, production et facturation avec un ERP local.</div></div>
           <div class="app-entry"><a class="app-tile" aria-describedby="desc-mini" href="/downloads/dbs-erp-mini/" id="download-dbs-erp-mini" ><span class="app-icon"><img src="/downloads/dbs-erp-mini/dbs-mini.png" width="58" height="58" alt=""></span><strong>DBS Mini</strong><small>Découvrir</small></a><button type="button" class="app-info" aria-controls="desc-mini" aria-expanded="false" aria-label="À propos de Mini"><span aria-hidden="true">i</span></button><div class="app-tooltip" id="desc-mini" role="tooltip" hidden>Un ERP compact : devis, commandes, achats, stocks, fabrication et livraisons pour les petites équipes.</div></div>
           <div class="app-entry"><a class="app-tile" aria-describedby="desc-labels" href="/downloads/dbs-labels/" id="download-dbs-labels" ><span class="app-icon"><img src="/downloads/dbs-labels/dbs-labels.png" width="58" height="58" alt=""></span><strong>DBS-Labels</strong><small>Essai gratuit</small></a><button type="button" class="app-info" aria-controls="desc-labels" aria-expanded="false" aria-label="À propos de Labels"><span aria-hidden="true">i</span></button><div class="app-tooltip" id="desc-labels" role="tooltip" hidden>Concevez, générez, imprimez et contrôlez vos étiquettes et colis à partir des commandes.</div></div>
-          <div class="app-entry"><a class="app-tile" aria-describedby="desc-link" href="https://link.dominos-dbs.com"  target="_blank" rel="noopener"><span class="app-icon"><svg class="app-picto" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14l4-4m-7 6-1 1a3.5 3.5 0 0 1-5-5l4-4a3.5 3.5 0 0 1 5 0m4 8a3.5 3.5 0 0 0 5 0l4-4a3.5 3.5 0 0 0-5-5l-1 1"/></svg></span><strong>DBS-Link</strong><small>Portail web</small></a><button type="button" class="app-info" aria-controls="desc-link" aria-expanded="false" aria-label="À propos de Link"><span aria-hidden="true">i</span></button><div class="app-tooltip" id="desc-link" role="tooltip" hidden>Accédez en ligne aux données de vos applications DBS ou de systèmes existants compatibles. Partagez-les avec vos équipes, clients et partenaires autorisés.</div></div>
+          <div class="app-entry"><a class="app-tile" aria-describedby="desc-link" href="https://link.dominos-dbs.com"  target="_blank" rel="noopener"><span class="app-icon"><svg class="app-picto" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14l4-4" stroke="#159e87"/><path d="M7 16l-1 1a3.5 3.5 0 0 1-5-5l4-4a3.5 3.5 0 0 1 5 0" stroke="#173b68"/><path d="M14 16a3.5 3.5 0 0 0 5 0l4-4a3.5 3.5 0 0 0-5-5l-1 1" stroke="#159e87"/></svg></span><strong>DBS-Link</strong><small>Portail web</small></a><button type="button" class="app-info" aria-controls="desc-link" aria-expanded="false" aria-label="À propos de Link"><span aria-hidden="true">i</span></button><div class="app-tooltip" id="desc-link" role="tooltip" hidden>Accédez en ligne aux données de vos applications DBS ou de systèmes existants compatibles. Partagez-les avec vos équipes, clients et partenaires autorisés.</div></div>
           <div class="app-entry"><a class="app-tile" aria-describedby="desc-pager" href="#dbs-pager-details"  ><span class="app-icon"><img src="/assets/dbs-pager.png" width="58" height="58" alt="" style="filter:url(#pager-red-tone)"></span><strong>DBS-Pager</strong><small>Tableau de bord mobile</small></a><button type="button" class="app-info" aria-controls="desc-pager" aria-expanded="false" aria-label="À propos de Pager"><span aria-hidden="true">i</span></button><div class="app-tooltip" id="desc-pager" role="tooltip" hidden>Votre tableau de bord de poche pour les applications DBS : alertes, suivi des indicateurs, validations et partage rapide, en mode local.</div></div>
           <div class="app-entry"><a class="app-tile" aria-describedby="desc-guide" href="/guide-responsable-formation/" id="download-guide-formation" ><span class="app-icon"><svg class="app-picto" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#173b68" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6v15M12 6C8 3 5 3 3 4v15c3-1 6 0 9 2 3-2 6-3 9-2V4c-2-1-5-1-9 2zM6 8l3 1m-3 3 3 1m6-4 3-1m-3 5 3-1"/><path d="M12 6v15" stroke="#159e87" stroke-width="1.6"/><path d="M6 8l3 1m-3 3 3 1m6-4 3-1m-3 5 3-1" stroke="#159e87" stroke-width="1.6"/></svg></span><strong>Guide Formation</strong><small class="guide-beta"><span>Bêta</span> · Gratuit</small></a><button type="button" class="app-info" aria-controls="desc-guide" aria-expanded="false" aria-label="À propos de Guide"><span aria-hidden="true">i</span></button><div class="app-tooltip" id="desc-guide" role="tooltip" hidden>Pilotez le cycle de formation : besoins, planification, achats, suivi, évaluations et dossiers CNFCPP.</div></div>
         </div>

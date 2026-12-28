@@ -1,6 +1,6 @@
 "use strict";
 const URL_INDEX="https://dominos-dbs.com/downloads/dbs-erp-mini/user-releases/latest.json";
-const VERSION="0.8.9", PRODUCT="DBS - ERP_mini", META=16*1024*1024, MAX=1024*1024*1024;
+const VERSION="0.9.0", PRODUCT="DBS - ERP_mini", META=16*1024*1024, MAX=1024*1024*1024;
 const PROD=Object.freeze({release:"MCowBQYDK2VwAyEAS1ZOWfL+ckDC8D/A2K+wc4RX853jOP/MLZ7kULX3bLw=",releasePin:"732cec485fd07a08a761d84da2549a42b52dc96fb84996d3dcdd3b04580e3619",activation:"MCowBQYDK2VwAyEA2EBi9S3HiBkRtoOD6394VXW7jukBmZ3xhbT4cU2Dnik=",activationPin:"24b4e9fc711c548a592db780e042f224722671c563eabfc46f302f25ff41a514"});
 const enc=new TextEncoder(), dec=new TextDecoder("utf-8",{fatal:true,ignoreBOM:true});
 function requireIt(b,m){if(!b)throw Error(m)}

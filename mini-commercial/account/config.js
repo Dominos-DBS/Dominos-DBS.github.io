@@ -1,2 +1,2 @@
-// HOLD — exact public config; only the actual intended subject and owner review may enable this page.
-window.DBS_ACCOUNT_CONFIG=Object.freeze({"enabled":false,"origin":"https://dominos-dbs.com","path":"/mini-commercial/account/","project":"https://zugenljcwopmlpxqmnws.supabase.co","publishableKey":"sb_publishable_p-xEKtSljHZvTmaCMvfyNA_xHA55Ix6","allowedSubjectHash":""});
+// Dedicated fictional account verification; owner-approved exact subject binding.
+window.DBS_ACCOUNT_CONFIG=Object.freeze({"enabled":true,"origin":"https://dominos-dbs.com","path":"/mini-commercial/account/","project":"https://zugenljcwopmlpxqmnws.supabase.co","publishableKey":"sb_publishable_p-xEKtSljHZvTmaCMvfyNA_xHA55Ix6","allowedSubjectHash":"1233124e212583588e4d6e3810eed04cebd02bbf20549eaf82378ef0559de1b2"});

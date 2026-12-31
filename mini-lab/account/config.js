@@ -1,0 +1,1 @@
+window.DBS_ACCOUNT_CONFIG=Object.freeze({"enabled":true,"origin":"https://dominos-dbs.com","path":"/mini-lab/account/","project":"https://btbplygpfwmfglrqaqvd.supabase.co","publishableKey":"sb_publishable_Y4l_ZJ7llflr8VXMlCTfSg_DHDunaIF","allowedSubjectHash":"b85f919e244ad26ad415566600fbf44fcd5a70bd365b07b129b9503196ada43f"});
